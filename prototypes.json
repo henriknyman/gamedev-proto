@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repo": "henriknyman/gamedev-proto",
-  "generated_at_utc": "2026-11-29T13:05:30Z",
+  "generated_at_utc": "2026-11-29T21:52:55Z",
   "prototypes": [
     {
       "tag": "proto-grapple-core-loop",
@@ -9,19 +9,19 @@
       "title": "Grapple",
       "slug": "core-loop",
       "branch": "proto/grapple/core-loop",
-      "commit_sha": "a52a4af",
-      "updated_at_utc": "2026-11-29T13:05:00Z",
+      "commit_sha": "7b45c58046becb5b3da10bb8bcf7947f8f23a07d",
+      "updated_at_utc": "2026-11-29T21:52:54Z",
       "vision_summary": "High-flying 2-8 player acrobatic platform arena combining Unravel 2-style pendulum grappling hooks, crisp wall-parkour, and high-stakes bouncy dodgeball combat where every enemy throw can either knock you out or be snatched out of mid-air to become your own ammo. 1. Momentum & Flow (Unravel-Style Rope Physics): Aim with the mouse and hold Right Mouse Button to latch onto platforms, walls, or high swing spars; pump...",
       "release_url": "https://github.com/henriknyman/gamedev-proto/releases/tag/proto-grapple-core-loop",
       "windows_zip": {
         "name": "grapple-windows-x64.zip",
         "url": "https://github.com/henriknyman/gamedev-proto/releases/download/proto-grapple-core-loop/grapple-windows-x64.zip",
-        "size_bytes": 7518651
+        "size_bytes": 7523549
       },
       "macos_zip": {
         "name": "grapple-macos-arm64.zip",
         "url": "https://github.com/henriknyman/gamedev-proto/releases/download/proto-grapple-core-loop/grapple-macos-arm64.zip",
-        "size_bytes": 6539294
+        "size_bytes": 6543203
       }
     }
   ]

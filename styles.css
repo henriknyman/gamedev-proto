@@ -323,6 +323,39 @@ code {
   color: var(--text);
 }
 
+.setup-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  padding: 1.35rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 1.35rem;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+}
+
+.setup-lead {
+  margin: 0 0 0.85rem;
+  color: #dbe5f4;
+  font-size: 0.96rem;
+}
+
+.setup-steps {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: #dbe5f4;
+  font-size: 0.93rem;
+}
+
+.setup-steps li {
+  margin-bottom: 0.4rem;
+}
+
+.setup-card-actions {
+  min-width: 300px;
+}
+
 .guide-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -430,5 +463,13 @@ code {
 
   .proto-card-top {
     flex-direction: column;
+  }
+
+  .setup-card {
+    grid-template-columns: 1fr;
+  }
+
+  .setup-card-actions {
+    min-width: 0;
   }
 }

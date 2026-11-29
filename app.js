@@ -320,7 +320,7 @@
     return disabled;
   }
 
-  function renderPrototypes(prototypes, repo, visitorOs) {
+  function renderPrototypes(prototypes, visitorOs) {
     const grid = document.getElementById("arcade-grid");
     const countEl = document.getElementById("proto-count");
     const xattrCmdEl = document.getElementById("macos-xattr-cmd");
@@ -462,6 +462,7 @@
     const osPill = document.getElementById("detected-os-pill");
     const statusEl = document.getElementById("catalog-status");
     const releasesLink = document.getElementById("repo-releases-link");
+    const winSetupLink = document.getElementById("win-setup-download-link");
 
     if (osPill) {
       if (visitorOs === "windows") {
@@ -476,6 +477,17 @@
     setupCopyButton();
 
     let repo = DEFAULT_REPO;
+    let hasRepoOverride = false;
+    try {
+      const params = new URLSearchParams(window.location.search || "");
+      const repoParam = params.get("repo");
+      if (typeof repoParam === "string" && isValidRepo(repoParam)) {
+        repo = repoParam.trim();
+        hasRepoOverride = true;
+      }
+    } catch {
+      hasRepoOverride = false;
+    }
     let staticPrototypes = [];
 
     try {
@@ -483,7 +495,7 @@
       if (resp.ok) {
         const data = await resp.json();
         if (data && typeof data === "object" && data.schema_version === 1) {
-          if (typeof data.repo === "string" && isValidRepo(data.repo)) {
+          if (!hasRepoOverride && typeof data.repo === "string" && isValidRepo(data.repo)) {
             repo = data.repo.trim();
           }
           if (Array.isArray(data.prototypes)) {
@@ -501,8 +513,17 @@
         releasesLink.href = relUrl;
       }
     }
+    if (winSetupLink) {
+      const setupUrl = `https://github.com/${repo}/releases/download/setup-windows-prototyper/gamedev-prototyper-setup-windows-x64.zip`;
+      if (isAllowedGitHubUrl(setupUrl)) {
+        winSetupLink.href = setupUrl;
+        if (visitorOs === "windows") {
+          winSetupLink.classList.add("is-recommended");
+        }
+      }
+    }
 
-    renderPrototypes(staticPrototypes, repo, visitorOs);
+    renderPrototypes(staticPrototypes, visitorOs);
     if (statusEl) {
       statusEl.textContent = "Loaded static catalog";
     }
@@ -521,7 +542,7 @@
           const livePrototypes = liveRaw.map(parseGitHubRelease).filter(Boolean);
           const merged = mergePrototypes(staticPrototypes, livePrototypes);
           if (JSON.stringify(merged) !== staticSnapshot) {
-            renderPrototypes(merged, repo, visitorOs);
+            renderPrototypes(merged, visitorOs);
           }
           if (statusEl) {
             statusEl.textContent = "Synced with GitHub Releases";
