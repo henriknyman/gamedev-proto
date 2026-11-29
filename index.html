@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rapid Prototyping Arcade | gamedev</title>
+  <meta name="description" content="Download playable Windows and macOS Gear 1 rapid prototype builds for Solo and 2-PC Home LAN playtesting.">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge">Gear 1 Pre-Releases</span>
+        <h1>Rapid Prototyping Arcade</h1>
+        <p class="subtitle">One-click Windows and Apple Silicon macOS builds for Solo and 2-PC Home LAN playtesting.</p>
+      </div>
+      <div class="header-meta">
+        <span id="detected-os-pill" class="pill pill-os" aria-live="polite">Detecting OS...</span>
+        <span id="catalog-status" class="status-text" aria-live="polite">Loading catalog...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="section" aria-labelledby="prototypes-heading">
+      <div class="section-header">
+        <h2 id="prototypes-heading">Active Prototypes</h2>
+        <span id="proto-count" class="pill pill-muted">0 builds</span>
+      </div>
+      <div id="arcade-grid" class="arcade-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section guide-section" aria-labelledby="guide-heading">
+      <div class="section-header">
+        <h2 id="guide-heading">How to Play (Solo &amp; 2-Player Home Wi-Fi / LAN)</h2>
+      </div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>1. Solo Quick Start</h3>
+          <ol>
+            <li>Download the <code>.zip</code> for your computer (Windows x64 or macOS Apple Silicon) and extract the full folder.</li>
+            <li>Double-click <code>Play-Solo.bat</code> on Windows or <code>Play-Solo.command</code> on macOS.</li>
+            <li>Optional live tuning: edit <code>games/&lt;game&gt;/assets/tuning.ron</code> inside the extracted folder.</li>
+          </ol>
+        </article>
+
+        <article class="guide-card">
+          <h3>2. 2-PC Home Wi-Fi / LAN</h3>
+          <ol>
+            <li><strong>Player 1 (Host):</strong> Run <code>Host-LAN.bat</code> or <code>Host-LAN.command</code>. On Windows, allow access on <strong>Private / Home networks</strong> if Windows Firewall prompts.</li>
+            <li><strong>Player 2 (Join):</strong> Run <code>Join-LAN.bat</code> or <code>Join-LAN.command</code>. It auto-discovers Player 1 on UDP port <code>41999</code>.</li>
+            <li>If router Wi-Fi isolation blocks local UDP broadcasts, paste Player 1's <code>gd1b...</code> ticket when prompted.</li>
+          </ol>
+        </article>
+
+        <article class="guide-card">
+          <h3>3. macOS Gatekeeper Tip</h3>
+          <p>Prototype builds are unsigned. Right-click <code>Play-Solo.command</code> and choose <strong>Open</strong>, or run this command in Terminal to clear quarantine on the extracted folder:</p>
+          <div class="copy-box">
+            <code id="macos-xattr-cmd">xattr -dr com.apple.quarantine ~/Downloads/&lt;game&gt;-macos-arm64</code>
+            <button id="copy-xattr-btn" type="button" class="btn-copy">Copy</button>
+          </div>
+          <p id="copy-feedback" class="copy-feedback" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Experimental Gear 1 prototypes isolated from SemVer production releases.</p>
+      <a id="repo-releases-link" href="https://github.com/henriknyman/gamedev-proto/releases" target="_blank" rel="noopener noreferrer">View all GitHub Releases</a>
+    </div>
+  </footer>
+</body>
+</html>
