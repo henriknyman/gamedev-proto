@@ -1,8 +1,29 @@
 {
   "schema_version": 1,
   "repo": "henriknyman/gamedev-proto",
-  "generated_at_utc": "2026-12-01T20:27:49Z",
+  "generated_at_utc": "2026-12-01T21:04:07Z",
   "prototypes": [
+    {
+      "tag": "proto-squishy-cat-core-loop",
+      "game": "squishy-cat",
+      "title": "SquishyCat",
+      "slug": "core-loop",
+      "branch": "proto/squishy-cat/core-loop",
+      "commit_sha": "745929e4c7c39dc23f403137185dfe25904d0e77",
+      "updated_at_utc": "2026-12-01T21:04:07Z",
+      "vision_summary": "A cozy, non-violent 2D Kawaii platformer set across five hand-crafted Japanese gardens framed by parallax mountains, cascading waterfalls, stone lanterns, and drifting petals. Players embody eight unique Kawaii animal spirits (led by Mochi the Calico Cat), exploring mossy terraces, squeezing colorful translucent and memory-foam squishy toys for tactile ASMR sound and animation, bouncing off giant elastic pudding c...",
+      "release_url": "https://github.com/henriknyman/gamedev-proto/releases/tag/proto-squishy-cat-core-loop",
+      "windows_zip": {
+        "name": "squishy-cat-windows-x64.zip",
+        "url": "https://github.com/henriknyman/gamedev-proto/releases/download/proto-squishy-cat-core-loop/squishy-cat-windows-x64.zip",
+        "size_bytes": 7717191
+      },
+      "macos_zip": {
+        "name": "squishy-cat-macos-arm64.zip",
+        "url": "https://github.com/henriknyman/gamedev-proto/releases/download/proto-squishy-cat-core-loop/squishy-cat-macos-arm64.zip",
+        "size_bytes": 6703264
+      }
+    },
     {
       "tag": "proto-grapple-core-loop",
       "game": "grapple",
