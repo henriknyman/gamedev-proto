@@ -1,2 +1,2 @@
-dca254f9a085a5068d3a4d29d92e0db9fb447ddbef9168e449369586c227fc60  grapple-macos-arm64.zip
-cdfa17d9ea70738f4966bb2e04988793d6178c0de62459d46a3b70bf36e6bf92  grapple-windows-x64.zip
+f2be63c063e98f11ec3466ee88b6f24469917337711512bb6ef0fbab13bb1fe6  squishy-cat-macos-arm64.zip
+730b0b7406f4668d2599c88d3bd01b490cf7f3d6da9eccdb2538cf08a21806d3  squishy-cat-windows-x64.zip
