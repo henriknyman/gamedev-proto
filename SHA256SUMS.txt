@@ -1,2 +1,2 @@
-f2be63c063e98f11ec3466ee88b6f24469917337711512bb6ef0fbab13bb1fe6  squishy-cat-macos-arm64.zip
-730b0b7406f4668d2599c88d3bd01b490cf7f3d6da9eccdb2538cf08a21806d3  squishy-cat-windows-x64.zip
+a035ef1e44dca39b44170e9e5ad3a212674e394bb5d8a2bbc0022b4cc885db2a  squishy-cat-macos-arm64.zip
+2ffd0c4ed3600ce090f43458b8b700755a39c7c24242cc6b80169738dfafcbf7  squishy-cat-windows-x64.zip
