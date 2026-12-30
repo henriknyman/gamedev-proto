@@ -1,2 +1,2 @@
-2267f5ffb914f719203f86443cb6cfa65a7c979f702ad15f50208f2a5bfad377  grapple-macos-arm64.zip
-654dd21af48a5f263bbea7f14e5a00d4a590398c7f4fef9ed3e5a40585f90a0b  grapple-windows-x64.zip
+7e7d2a7f200bd07e606a4a849844ac60cd46d54820ce94abf81c599c0acf3559  grapple-macos-arm64.zip
+acf089c7850918c57b755e1e1b66d1a40efec02e92dbb0de37f62f2cc89270a5  grapple-windows-x64.zip
